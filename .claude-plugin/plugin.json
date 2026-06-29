@@ -1,0 +1,21 @@
+{
+  "name": "analyze-video",
+  "description": "Analyze any video (any genre) through a user-chosen lens (purpose/perspective). Reuses the watch plugin for ingestion (download + frames + transcript), then extracts message, dense content digest, structure, insights, and lessons in a uniform 8-section format. Depends on the watch plugin (bradautomates/claude-video) for ingestion.",
+  "version": "0.1.0",
+  "author": {
+    "name": "shagal"
+  },
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "analysis",
+    "youtube",
+    "insights",
+    "transcript",
+    "lens",
+    "summary"
+  ],
+  "skills": [
+    "./skills/analyze-video"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "analyze-video",
+  "id": "analyze-video",
+  "owner": {
+    "name": "shagal"
+  },
+  "metadata": {
+    "description": "Lens-driven, genre-agnostic video analysis — extract message, structure, insights, and lessons at high density.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "analyze-video",
+      "source": "./",
+      "description": "Analyze any video through a chosen lens (purpose/perspective). Reuses the watch plugin for ingestion, then produces a uniform 8-section dense analysis (message, digest, structure, insights, lessons).",
+      "version": "0.1.0",
+      "author": {
+        "name": "shagal"
+      },
+      "keywords": [
+        "video",
+        "analysis",
+        "youtube",
+        "insights",
+        "transcript",
+        "lens"
+      ],
+      "category": "productivity"
+    }
+  ]
+}
